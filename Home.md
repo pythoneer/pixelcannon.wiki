@@ -18,3 +18,6 @@ apps: filesystem/apps/calculator/main.bin \
       filesystem/apps/pixelcannon/assets \
         ...
 ```
+
+
+http://chrishecker.com/Miscellaneous_Technical_Articles
